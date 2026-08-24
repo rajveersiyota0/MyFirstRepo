@@ -7,5 +7,5 @@ const app = express();
 connectDB();
 
 app.listen(3000 , ()=>{
-    console.log("Server Is running")
+    console.log(`Server is running on PORT ${3000}`);
 })
