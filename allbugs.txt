@@ -1,2 +1,4 @@
 bug 1 fixed
 bug 2 fixed 
+bug 3 fixed
+bug 4 fixed
